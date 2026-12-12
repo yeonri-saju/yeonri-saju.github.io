@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>연리 사주 | 오픈 기념 무료 사주 상담 · 1:1 맞춤 사주 리포트</title>
-<meta name="description" content="오픈 기념으로 선착순 10분께 핵심 사주 풀이를 무료로 봐 드립니다. 생년월일과 태어난 시간, 가장 궁금한 고민 한 가지만 남기면 1:1로 읽어 카카오톡으로 답해 드립니다. 2027 새해 운세·재물운·이직·이사·연애, 그리고 약 50페이지 상세 사주 리포트(19,800원).">
+<meta name="description" content="오픈 기념으로 선착순 10분께 핵심 사주 풀이를 무료로 봐 드립니다. 생년월일과 태어난 시간, 가장 궁금한 고민 한 가지만 페이지에서 바로 접수하시면 1:1로 읽어 남겨 주신 연락처로 답해 드립니다. 2027 새해 운세·재물운·이직·이사·연애, 그리고 약 50페이지 상세 사주 리포트(19,800원).">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://yeonri-saju.github.io/">
 <meta name="theme-color" content="#111A2C">
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="연리 사주 (YEONRI SAJU)">
 <meta property="og:title" content="연리 사주 | 오픈 기념 무료 사주 상담 · 선착순 10명">
-<meta property="og:description" content="오픈 기념 무료 핵심 사주 풀이. 2027 새해 운세·재물운·이직/이사·연애 중 가장 궁금한 한 가지를 1:1로 읽어 카카오톡으로 답해 드립니다. 약 50페이지 상세 리포트 19,800원.">
+<meta property="og:description" content="오픈 기념 무료 핵심 사주 풀이. 2027 새해 운세·재물운·이직/이사·연애 중 가장 궁금한 한 가지를 1:1로 읽어 남겨 주신 연락처로 답해 드립니다. 약 50페이지 상세 리포트 19,800원.">
 <meta property="og:url" content="https://yeonri-saju.github.io/">
 <meta property="og:image" content="https://yeonri-saju.github.io/assets/yeonri-og.png">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="연리 사주 | 오픈 기념 무료 사주 상담 (선착순 10명)">
-<meta name="twitter:description" content="오픈 기념 무료 핵심 사주 풀이 · 2027 새해 운세·재물운·이직/이사·연애를 1:1 카카오톡 상담으로. 50페이지 상세 리포트도 있습니다.">
+<meta name="twitter:description" content="오픈 기념 무료 핵심 사주 풀이 · 2027 새해 운세·재물운·이직/이사·연애를 1:1 답변으로. 50페이지 상세 리포트도 있습니다.">
 <meta name="twitter:image" content="https://yeonri-saju.github.io/assets/yeonri-og.png">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -80,7 +80,7 @@
       "@type": "Service",
       "@id": "https://yeonri-saju.github.io/#free-consult",
       "name": "오픈 기념 무료 핵심 사주 풀이",
-      "serviceType": "무료 핵심 사주 상담 (1:1 카카오톡)",
+      "serviceType": "무료 핵심 사주 상담 (1:1 답변)",
       "description": "생년월일·태어난 시간·양력/음력·성별과 가장 궁금한 고민 한 가지를 받아, 2027년 새해 운세·재물운·이직/이사·연애 중 한 가지를 핵심만 1:1로 풀이합니다. 오픈 기념 선착순 10명.",
       "provider": { "@id": "https://yeonri-saju.github.io/#brand" },
       "areaServed": { "@type": "Country", "name": "KR" },
@@ -427,18 +427,32 @@ br.br-sm{display:none}
 .form-note{margin-top:12px;font-size:12.5px;line-height:1.72;color:var(--ink-3)}
 .form-status{margin-top:12px;font-size:13px;line-height:1.7;color:var(--gold-ink);min-height:1.2em}
 .form-status.err-status{color:var(--alert)}
-.fallback{
-  margin-top:14px;padding:16px;border:1px dashed rgba(184,149,82,.65);
-  background:rgba(184,149,82,.07);
+.btn:disabled{opacity:.65;cursor:default;transform:none}
+
+.form-success{
+  margin-top:6px;padding:clamp(26px,3.4vw,38px) clamp(20px,2.6vw,30px);
+  border:1px solid rgba(184,149,82,.5);background:rgba(184,149,82,.09);
+  text-align:center;
 }
-.fallback[hidden]{display:none}
-.fallback p{font-size:13px;line-height:1.72;color:var(--ink-2)}
-.fallback strong{font-weight:500;color:var(--ink)}
-.fallback-text{
-  width:100%;margin-top:12px;padding:12px;font:inherit;font-size:13.5px;line-height:1.7;
-  color:var(--ink);background:#fff;border:1px solid var(--line-field);border-radius:2px;resize:vertical;
+.form-success[hidden]{display:none}
+.form-success .fs-mark{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:46px;height:46px;margin-bottom:18px;border-radius:50%;
+  border:1px solid rgba(184,149,82,.6);color:var(--gold-ink);
+  font-size:20px;line-height:1;
 }
-.fallback .btn{margin-top:12px;width:100%}
+.form-success h4{
+  font-family:var(--serif);font-weight:500;font-size:clamp(1.24rem,2.1vw,1.46rem);
+  letter-spacing:-.02em;color:var(--ink);
+}
+.form-success p{margin-top:12px;font-size:14.5px;line-height:1.82;color:var(--ink-2)}
+.form-success .fs-sub{
+  margin-top:20px;padding-top:16px;border-top:1px solid rgba(184,149,82,.28);
+  font-size:13px;line-height:1.72;color:var(--ink-3);
+}
+.form-success .fs-sub a{color:var(--ink);border-bottom:1px solid rgba(184,149,82,.6);padding-bottom:1px}
+.form-success .fs-sub a:hover{color:var(--gold-ink);border-bottom-color:var(--gold-ink)}
+form.is-done .field,form.is-done .form-submit,form.is-done .form-head p{display:none}
 
 .free-side{
   background:rgba(17,26,44,.035);border:1px solid var(--line-ivory);
@@ -700,7 +714,7 @@ br.br-sm{display:none}
         <h1 id="hero-title" class="serif">내 사주,<br>무료로 먼저</h1>
         <p class="hero-en">Yeonri Saju · Free Reading</p>
         <p class="hero-tagline serif">오픈 기념으로 열 분께,<br>핵심 사주 풀이를 무료로 보내 드립니다</p>
-        <p class="hero-desc">생년월일과 태어난 시간, 그리고 가장 궁금한 고민 한 가지만 알려 주세요. 2027년 새해 운세, 재물운, 이직·이사, 연애 중 궁금한 지점을 1:1로 읽어 카카오톡으로 답해 드립니다.</p>
+        <p class="hero-desc">생년월일과 태어난 시간, 그리고 가장 궁금한 고민 한 가지만 알려 주세요. 2027년 새해 운세, 재물운, 이직·이사, 연애 중 궁금한 지점을 1:1로 읽어 남겨 주신 연락처로 답해 드립니다.</p>
         <ul class="hero-meta">
           <li><span class="k">Event</span><span class="v">오픈 기념 무료</span></li>
           <li><span class="k">Reading</span><span class="v">1:1 핵심 사주 풀이</span></li>
@@ -733,7 +747,7 @@ br.br-sm{display:none}
         </div>
         <p class="eyebrow">Free Reading · 오픈 기념</p>
         <h2 id="free-title" class="serif">오픈 기념,<br class="br-sm"> 무료 핵심 사주 풀이</h2>
-        <p class="lede">아래 네 가지만 적고 버튼을 누르면 <strong>신청 양식이 복사</strong>되고 <strong>카카오톡 오픈채팅</strong>이 열립니다. 열린 채팅창에 붙여 넣어 보내 주세요. 지금은 오픈 기념으로 <strong>선착순 10분</strong>께 무료로 봐 드립니다.</p>
+        <p class="lede">아래 다섯 가지만 적고 버튼을 누르면 <strong>바로 접수</strong>됩니다. 신청 순서대로 확인해 <strong>남겨 주신 연락처로 1:1 답변</strong>드립니다. 지금은 오픈 기념으로 <strong>선착순 10분</strong>께 무료로 봐 드립니다.</p>
       </div>
 
       <div class="free-grid">
@@ -741,25 +755,26 @@ br.br-sm{display:none}
           <div class="form-head">
             <span class="apply-k">Free Application</span>
             <h3>무료 사주 신청서</h3>
-            <p>적어 주신 내용은 신청 양식으로 정리되어 복사됩니다. 마지막 ‘카카오톡 열기’에서 채팅창에 붙여 넣기만 하시면 됩니다.</p>
+            <p>적어 주신 내용은 이 페이지에서 바로 접수됩니다. 답변은 남겨 주신 연락처로 드립니다.</p>
           </div>
 
           <div class="field" role="group" aria-labelledby="lbl-birth">
             <label class="label" id="lbl-birth" for="birthDate"><span class="num">01</span>생년월일 <span class="req">필수</span></label>
             <div class="row-2">
-              <input class="input" type="date" id="birthDate" name="birthDate" min="1900-01-01" max="2026-12-31" aria-describedby="err-birth">
+              <input class="input" type="text" id="birthDate" name="birthDate" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="예: 19880521 또는 1988-05-21" aria-describedby="hint-birth err-birth">
               <div class="seg" role="radiogroup" aria-label="양력 또는 음력">
                 <label><input type="radio" name="calendar" value="양력" checked><span>양력</span></label>
                 <label><input type="radio" name="calendar" value="음력"><span>음력</span></label>
               </div>
             </div>
-            <p class="err" id="err-birth" hidden>생년월일을 입력해 주세요.</p>
+            <p class="hint" id="hint-birth">숫자 8자리로 적어 주세요. (예: 19880521)</p>
+            <p class="err" id="err-birth" hidden>생년월일을 8자리로 적어 주세요. (예: 19880521)</p>
           </div>
 
           <div class="field" role="group" aria-labelledby="lbl-time">
             <label class="label" id="lbl-time" for="birthTime"><span class="num">02</span>태어난 시간 <span class="opt">선택</span></label>
             <div class="row-2">
-              <input class="input" type="time" id="birthTime" name="birthTime" aria-describedby="hint-time">
+              <input class="input" type="text" id="birthTime" name="birthTime" autocomplete="off" maxlength="24" placeholder="예: 오전 5시 20분 또는 14:30" aria-describedby="hint-time">
               <label class="check"><input type="checkbox" id="timeUnknown"><span>태어난 시간을 모릅니다</span></label>
             </div>
             <p class="hint" id="hint-time">시간을 모르시면 ‘모름’으로 두고 신청하셔도 됩니다.</p>
@@ -788,37 +803,45 @@ br.br-sm{display:none}
             <p class="err" id="err-concern" hidden>가장 궁금한 고민을 하나 골라 주세요.</p>
           </div>
 
+          <div class="field" role="group" aria-labelledby="lbl-contact">
+            <label class="label" id="lbl-contact" for="contact"><span class="num">05</span>답변 받으실 연락처 <span class="req">필수</span></label>
+            <input class="input" type="text" id="contact" name="contact" autocomplete="off" maxlength="60" placeholder="예: name@naver.com 또는 010-1234-5678 / 카톡 ID" aria-describedby="hint-contact err-contact">
+            <p class="hint" id="hint-contact">무료 사주 풀이를 돌려받으실 곳입니다. 이메일·전화번호·카톡 ID 중 편한 것으로 적어 주세요.</p>
+            <p class="err" id="err-contact" hidden>답변 받으실 연락처를 적어 주세요.</p>
+          </div>
+
           <div class="form-submit">
-            <button type="submit" class="btn btn-gold btn-wide" id="copyBtn">신청 양식 복사하고 카카오톡 열기 <span class="arw" aria-hidden="true">↗</span></button>
-            <p class="form-note">버튼을 누르면 신청 양식이 클립보드에 복사되고, 카카오톡 오픈채팅이 새 창으로 열립니다. 복사가 되지 않는 브라우저에서는 아래에 복사할 내용을 보여 드립니다.</p>
+            <button type="submit" class="btn btn-gold btn-wide" id="submitBtn">무료 사주 신청하기 <span class="arw" aria-hidden="true">↗</span></button>
+            <p class="form-note">버튼을 누르면 신청서가 바로 접수됩니다. 적어 주신 내용은 무료 사주 풀이 답변 목적으로만 사용합니다.</p>
             <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-            <div class="fallback" id="copyFallback" hidden>
-              <p><strong>자동 복사가 되지 않았습니다.</strong> 아래 내용을 길게 눌러 전체 선택·복사한 뒤, 카카오톡 채팅창에 붙여 넣어 주세요.</p>
-              <textarea class="fallback-text" id="copyFallbackText" rows="7" readonly aria-label="복사할 신청 양식"></textarea>
-              <a class="btn btn-line" href="https://open.kakao.com/o/stlIk80i" target="_blank" rel="noopener noreferrer">카카오톡 오픈채팅 열기 <span class="arw" aria-hidden="true">↗</span></a>
-            </div>
+          </div>
+
+          <div class="form-success" id="formSuccess" hidden role="status" aria-live="polite">
+            <span class="fs-mark" aria-hidden="true">✓</span>
+            <h4>신청이 접수되었습니다!</h4>
+            <p>신청 순서대로 확인 후<br>남겨 주신 연락처로 1:1 답변드릴게요.</p>
+            <p class="fs-sub">더 깊은 전체 풀이가 필요하시면 약 50페이지 상세 리포트도 있습니다. <a href="#apply">상세 리포트 보기</a></p>
           </div>
         </form>
 
         <aside class="free-side" aria-label="무료 사주 안내">
           <div>
-            <h3>양식 없이 바로 채팅도 됩니다</h3>
-            <p class="side-desc">적는 게 번거로우시면 그냥 말을 걸어 주세요. 필요한 것만 여쭙고 바로 봐 드립니다.</p>
-            <a class="btn btn-line btn-wide" href="https://open.kakao.com/o/stlIk80i" target="_blank" rel="noopener noreferrer">카카오톡 오픈채팅 바로 가기 <span class="arw" aria-hidden="true">↗</span></a>
+            <h3>페이지에서 바로 접수됩니다</h3>
+            <p class="side-desc">신청서를 다 적고 버튼을 한 번 누르면 접수가 끝납니다. 채팅창에 붙여 넣거나 따로 보내실 것은 없습니다.</p>
           </div>
 
           <ul class="free-list">
             <li><span class="k">무료로 보는 것</span>2027 새해 운세 · 재물운 · 이직·이사 · 연애·인연 중 가장 궁금한 한 가지의 핵심 풀이</li>
-            <li><span class="k">답하는 방식</span>1:1 카카오톡 답변 · 신청 순서대로</li>
+            <li><span class="k">답하는 방식</span>남겨 주신 연락처로 1:1 답변 · 신청 순서대로</li>
             <li><span class="k">인원</span>오픈 기념 선착순 10명</li>
           </ul>
 
           <p class="review-note">받아보신 뒤 솔직한 한 줄 후기만 남겨 주시면 큰 힘이 됩니다.</p>
 
           <ul class="free-steps">
-            <li><span class="n">1</span><span>신청서를 적고 버튼으로 양식을 복사합니다.</span></li>
-            <li><span class="n">2</span><span>카카오톡 오픈채팅에 붙여 넣어 보냅니다.</span></li>
-            <li><span class="n">3</span><span>신청 순서대로 1:1 풀이를 답해 드립니다.</span></li>
+            <li><span class="n">1</span><span>신청서를 적고 [무료 사주 신청하기]를 누릅니다.</span></li>
+            <li><span class="n">2</span><span>바로 접수 완료 — 따로 보내실 것은 없습니다.</span></li>
+            <li><span class="n">3</span><span>신청 순서대로 남겨 주신 연락처로 1:1 답변드립니다.</span></li>
           </ul>
 
           <dl class="free-faq">
@@ -1009,8 +1032,6 @@ br.br-sm{display:none}
 
 <script>
 (function(){
-  var KAKAO_URL = 'https://open.kakao.com/o/stlIk80i';
-
   /* header */
   var header = document.getElementById('header');
   function onScroll(){
@@ -1021,20 +1042,27 @@ br.br-sm{display:none}
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* elements */
   var form = document.getElementById('freeForm');
   if (!form) return;
+
+  /* Web3Forms — 공개 액세스 키(클라이언트 코드에 써도 되는 공개 값) */
+  var ENDPOINT = 'https://api.web3forms.com/submit';
+  var ACCESS_KEY = 'b0a6e95d-62a0-40bf-b217-c8d59ac594f6';
 
   var birthDate = document.getElementById('birthDate');
   var birthTime = document.getElementById('birthTime');
   var timeUnknown = document.getElementById('timeUnknown');
   var concernDetail = document.getElementById('concernDetail');
+  var contact = document.getElementById('contact');
+  var submitBtn = document.getElementById('submitBtn');
   var status = document.getElementById('formStatus');
-  var fallback = document.getElementById('copyFallback');
-  var fallbackText = document.getElementById('copyFallbackText');
+  var successBox = document.getElementById('formSuccess');
   var errBirth = document.getElementById('err-birth');
   var errGender = document.getElementById('err-gender');
   var errConcern = document.getElementById('err-concern');
+  var errContact = document.getElementById('err-contact');
+
+  var sending = false;
 
   function pad2(n){ return (n < 10 ? '0' : '') + n; }
 
@@ -1043,77 +1071,136 @@ br.br-sm{display:none}
     return el ? el.value : '';
   }
 
-  function formatDate(v){
-    var p = v.split('-');
-    if (p.length !== 3) return v;
-    return p[0] + '. ' + p[1] + '. ' + p[2];
+  /* ---------- 01 생년월일: 19880521 · 1988-05-21 · 1988.5.21 모두 받는다 ---------- */
+  function parseBirth(raw){
+    if (!raw) return null;
+    var s = String(raw).replace(/\s/g, '').replace(/[.\/]/g, '-');
+    var m = s.match(/^(\d{4})-?(\d{1,2})-?(\d{1,2})$/);
+    if (!m) return null;
+    var y = parseInt(m[1], 10), mo = parseInt(m[2], 10), d = parseInt(m[3], 10);
+    if (y < 1900 || y > 2100) return null;
+    var dt = new Date(Date.UTC(y, mo - 1, d));
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+    var now = new Date();
+    var todayKey = now.getFullYear() * 10000 + (now.getMonth() + 1) * 100 + now.getDate();
+    if (y * 10000 + mo * 100 + d > todayKey) return null;
+    return { y: y, m: mo, d: d };
   }
 
-  function formatTime(v){
-    if (!v) return '모름';
-    var p = v.split(':');
-    var h = parseInt(p[0], 10);
-    var m = parseInt(p[1], 10);
-    if (isNaN(h)) return '모름';
-    var label = h < 12 ? '오전' : '오후';
-    var hh = h % 12;
-    if (hh === 0) hh = 12;
-    if (!m) return label + ' ' + hh + '시';
-    return label + ' ' + hh + '시 ' + m + '분';
+  function formatBirth(p){
+    return p.y + '. ' + pad2(p.m) + '. ' + pad2(p.d);
   }
 
-  function buildText(){
-    var cal = picked('calendar') || '양력';
-    var gender = picked('gender');
-    var concern = picked('concern');
-    var detail = (concernDetail && concernDetail.value ? concernDetail.value.trim() : '');
-    var time = timeUnknown && timeUnknown.checked ? '모름' : formatTime(birthTime ? birthTime.value : '');
-
-    var lines = [];
-    lines.push('[연리 사주 · 오픈 기념 무료 사주 신청]');
-    lines.push('');
-    lines.push('· 생년월일: ' + formatDate(birthDate.value) + ' (' + cal + ')');
-    lines.push('· 태어난 시간: ' + time);
-    lines.push('· 성별: ' + gender);
-    lines.push('· 궁금한 고민: ' + concern + (detail ? ' — ' + detail : ''));
-    lines.push('');
-    lines.push('위 내용으로 무료 사주 풀이 부탁드립니다. 감사합니다.');
-    return lines.join('\n');
+  function birthISO(p){
+    return p.y + '-' + pad2(p.m) + '-' + pad2(p.d);
   }
 
-  function legacyCopy(text){
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0';
-    document.body.appendChild(ta);
-    var ok = false;
-    try {
-      ta.focus();
-      ta.select();
-      ta.setSelectionRange(0, text.length);
-      ok = document.execCommand('copy');
-    } catch (e) {
-      ok = false;
+  /* ---------- 02 생시: 오전 5시 20분 · 오후 2:30 · 14:30 · 0520 ---------- */
+  function parseTime(raw){
+    var s = String(raw || '').trim();
+    if (!s) return '';
+
+    var lower = s.toLowerCase();
+    var ap = '';
+    if (/오전|아침|새벽|am/.test(lower)) ap = '오전';
+    else if (/오후|낮|점심|저녁|밤|pm/.test(lower)) ap = '오후';
+
+    var h = -1, mi = 0;
+    var digitsOnly = s.replace(/[^\d]/g, '');
+    var isPlainDigits = digitsOnly.length >= 3 && digitsOnly.length <= 4 &&
+      digitsOnly.length === s.replace(/\s/g, '').length;
+
+    if (isPlainDigits) {
+      if (digitsOnly.length === 4) { h = parseInt(digitsOnly.slice(0, 2), 10); mi = parseInt(digitsOnly.slice(2), 10); }
+      else { h = parseInt(digitsOnly.slice(0, 1), 10); mi = parseInt(digitsOnly.slice(1), 10); }
+      if (!ap) ap = h < 12 ? '오전' : '오후';
+    } else {
+      var m = s.match(/(\d{1,2})\s*[:시]\s*(\d{1,2})?/);
+      if (m) {
+        h = parseInt(m[1], 10);
+        mi = m[2] ? parseInt(m[2], 10) : 0;
+      } else if (digitsOnly.length <= 2 && digitsOnly.length > 0) {
+        h = parseInt(digitsOnly, 10);
+      }
     }
-    document.body.removeChild(ta);
-    return ok;
-  }
 
-  function copyText(text){
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(text).then(function(){ return true; }, function(){ return legacyCopy(text); });
+    if (h < 0 || h > 23 || mi < 0 || mi > 59) return s;
+
+    if (!ap) {
+      if (h === 0) ap = '오전';
+      else if (h > 12) ap = '오후';
+      else return s; /* 1~12시에 오전·오후 표기가 없으면 적어 주신 그대로 둔다 */
     }
-    return Promise.resolve(legacyCopy(text));
+
+    var h24 = h;
+    if (ap === '오후' && h < 12) h24 = h + 12;
+    if (ap === '오전' && h === 12) h24 = 0;
+
+    var h12 = h24 % 12;
+    if (h12 === 0) h12 = 12;
+    return ap + ' ' + h12 + '시' + (mi ? ' ' + mi + '분' : '');
   }
 
+  function readTime(){
+    if (timeUnknown && timeUnknown.checked) return '모름';
+    var raw = birthTime && birthTime.value ? birthTime.value.trim() : '';
+    if (!raw) return '모름';
+    return parseTime(raw) || raw;
+  }
+
+  /* ---------- 05 연락처 ---------- */
+  function looksLikeEmail(s){
+    return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s);
+  }
+
+  function contactError(v){
+    var s = String(v || '').trim();
+    if (!s) return '답변 받으실 연락처를 적어 주세요.';
+    if (s.indexOf('@') >= 0 && !looksLikeEmail(s)) {
+      return '이메일 주소를 다시 확인해 주세요. (예: name@naver.com)';
+    }
+    if (/^[\d\s\-+().]+$/.test(s) && s.replace(/[^\d]/g, '').length < 8) {
+      return '전화번호를 다시 확인해 주세요. (예: 010-1234-5678)';
+    }
+    if (s.length < 2) return '답변 받으실 연락처를 적어 주세요.';
+    return '';
+  }
+
+  /* ---------- 상태 표시 ---------- */
   function setStatus(msg, isError){
     if (!status) return;
     status.textContent = msg || '';
     status.classList.toggle('err-status', !!isError);
   }
 
-  /* time unknown toggle */
+  function setSending(on){
+    sending = !!on;
+    if (!submitBtn) return;
+    if (!submitBtn.dataset.label) { submitBtn.dataset.label = submitBtn.innerHTML; }
+    submitBtn.disabled = !!on;
+    submitBtn.innerHTML = on ? '접수 중…' : submitBtn.dataset.label;
+  }
+
+  function clearErrors(){
+    if (errBirth) { errBirth.hidden = true; }
+    if (errGender) { errGender.hidden = true; }
+    if (errConcern) { errConcern.hidden = true; }
+    if (errContact) {
+      errContact.textContent = '답변 받으실 연락처를 적어 주세요.';
+      errContact.hidden = true;
+    }
+    Array.prototype.forEach.call(form.querySelectorAll('.field.invalid'), function(f){
+      f.classList.remove('invalid');
+    });
+    setStatus('', false);
+  }
+
+  function markInvalid(fieldEl, errEl){
+    if (fieldEl) { fieldEl.classList.add('invalid'); }
+    if (errEl) { errEl.hidden = false; }
+  }
+
+  /* 시간 모름 체크 */
   if (timeUnknown && birthTime) {
     timeUnknown.addEventListener('change', function(){
       birthTime.disabled = timeUnknown.checked;
@@ -1122,80 +1209,131 @@ br.br-sm{display:none}
     if (timeUnknown.checked) { birthTime.disabled = true; }
   }
 
-  function clearErrors(){
-    if (errBirth) { errBirth.hidden = true; }
-    if (errGender) { errGender.hidden = true; }
-    if (errConcern) { errConcern.hidden = true; }
-    Array.prototype.forEach.call(form.querySelectorAll('.field.invalid'), function(f){
-      f.classList.remove('invalid');
+  /* 생년월일: 숫자·구분자만 남기고, 칸을 벗어날 때 YYYY-MM-DD로 정리 */
+  if (birthDate) {
+    birthDate.addEventListener('input', function(){
+      var cleaned = birthDate.value.replace(/[^\d\-.\/\s]/g, '');
+      if (cleaned !== birthDate.value) { birthDate.value = cleaned; }
     });
-    setStatus('', false);
-    if (fallback) { fallback.hidden = true; }
+    birthDate.addEventListener('blur', function(){
+      var p = parseBirth(birthDate.value);
+      if (p) { birthDate.value = birthISO(p); }
+      var field = birthDate.closest('.field');
+      if (field) { field.classList.remove('invalid'); }
+      if (errBirth) { errBirth.hidden = true; }
+    });
   }
 
-  function markInvalid(fieldEl, errEl){
-    if (fieldEl) { fieldEl.classList.add('invalid'); }
-    if (errEl) { errEl.hidden = false; }
+  /* 생시: 칸을 벗어날 때 읽을 수 있는 표기면 정리해서 보여 준다 */
+  if (birthTime) {
+    birthTime.addEventListener('blur', function(){
+      if (timeUnknown && timeUnknown.checked) return;
+      var out = parseTime(birthTime.value);
+      if (out && out !== birthTime.value.trim()) { birthTime.value = out; }
+    });
+  }
+
+  function showSuccess(){
+    setSending(false);
+    form.classList.add('is-done');
+    setStatus('', false);
+    if (successBox) {
+      successBox.hidden = false;
+      try {
+        successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } catch (err) {
+        successBox.scrollIntoView();
+      }
+    }
   }
 
   form.addEventListener('submit', function(e){
     e.preventDefault();
+    if (sending) return;
     clearErrors();
 
     var firstBad = null;
-    if (!birthDate.value) {
-      markInvalid(birthDate.closest('.field'), errBirth);
+    var birth = parseBirth(birthDate ? birthDate.value : '');
+
+    if (!birth) {
+      markInvalid(birthDate ? birthDate.closest('.field') : null, errBirth);
       firstBad = firstBad || birthDate;
     }
     if (!picked('gender')) {
-      var gField = form.querySelector('input[name="gender"]').closest('.field');
-      markInvalid(gField, errGender);
+      markInvalid(form.querySelector('input[name="gender"]').closest('.field'), errGender);
       firstBad = firstBad || form.querySelector('input[name="gender"]');
     }
     if (!picked('concern')) {
-      var cField = form.querySelector('input[name="concern"]').closest('.field');
-      markInvalid(cField, errConcern);
+      markInvalid(form.querySelector('input[name="concern"]').closest('.field'), errConcern);
       firstBad = firstBad || form.querySelector('input[name="concern"]');
     }
+    var cErr = contactError(contact ? contact.value : '');
+    if (cErr) {
+      if (errContact) { errContact.textContent = cErr; }
+      markInvalid(contact ? contact.closest('.field') : null, errContact);
+      firstBad = firstBad || contact;
+    }
+
     if (firstBad) {
-      setStatus('입력하지 않은 항목이 있습니다. 표시된 곳을 확인해 주세요.', true);
-      if (firstBad.focus) { firstBad.focus({ preventScroll: false }); }
+      setStatus('입력하지 않았거나 확인이 필요한 항목이 있습니다. 표시된 곳을 확인해 주세요.', true);
+      if (firstBad.focus) { firstBad.focus(); }
       return;
     }
 
-    var text = buildText();
+    var calendar = picked('calendar') || '양력';
+    var gender = picked('gender');
+    var concern = picked('concern');
+    var detail = concernDetail && concernDetail.value ? concernDetail.value.trim() : '';
+    var time = readTime();
+    var contactValue = contact.value.trim();
 
-    /* open the chat window while the user gesture is still active (Safari blocks it after an await) */
-    var win = null;
-    try { win = window.open(KAKAO_URL, '_blank'); } catch (err) { win = null; }
-    if (win) { try { win.opener = null; } catch (err) {} }
+    var payload = {
+      access_key: ACCESS_KEY,
+      subject: '[연리 사주] 무료 사주 신청 · ' + gender + ' · ' + concern,
+      from_name: '연리 사주 무료 신청서',
+      '생년월일': formatBirth(birth) + ' (' + calendar + ')',
+      '태어난 시간': time,
+      '성별': gender,
+      '궁금한 고민': concern + (detail ? ' — ' + detail : ''),
+      '답변 받을 연락처': contactValue,
+      '접수 시각': new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' }),
+      botcheck: false
+    };
+    if (looksLikeEmail(contactValue)) { payload.replyto = contactValue; }
 
-    setStatus('신청 양식을 복사하고 있습니다…', false);
+    setSending(true);
+    setStatus('신청서를 보내고 있습니다…', false);
 
-    copyText(text).then(function(copied){
-      if (copied) {
-        if (fallback) { fallback.hidden = true; }
-        if (win) {
-          setStatus('신청 양식이 복사되었습니다. 열린 카카오톡 채팅창에 붙여 넣어 보내 주세요.', false);
-        } else {
-          setStatus('신청 양식이 복사되었습니다. 새 창이 열리지 않았다면 ‘카카오톡 오픈채팅 바로 가기’를 눌러 주세요.', false);
-        }
-      } else {
-        setStatus('자동 복사가 되지 않았습니다. 아래 내용을 복사한 뒤 카카오톡 채팅창에 붙여 넣어 주세요.', true);
-        if (fallback && fallbackText) {
-          fallbackText.value = text;
-          fallback.hidden = false;
-          try {
-            fallbackText.focus();
-            fallbackText.select();
-            fallbackText.setSelectionRange(0, text.length);
-          } catch (err) {}
-        }
-      }
+    var controller = null;
+    var timer = null;
+    try {
+      controller = new AbortController();
+      timer = setTimeout(function(){ try { controller.abort(); } catch (err) {} }, 15000);
+    } catch (err) { controller = null; }
+
+    var opts = {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    };
+    if (controller) { opts.signal = controller.signal; }
+
+    fetch(ENDPOINT, opts).then(function(res){
+      return res.json().catch(function(){ return {}; }).then(function(json){
+        return { ok: res.ok, json: json };
+      });
+    }).then(function(r){
+      if (!r.ok) { throw new Error('send-failed'); }
+      showSuccess();
+    }).catch(function(){
+      setSending(false);
+      setStatus('접수가 되지 않았습니다. 잠시 후 다시 [무료 사주 신청하기]를 눌러 주세요.', true);
+    }).then(function(){
+      if (timer) { clearTimeout(timer); }
     });
   });
 
-  /* clear a field's error as soon as it is fixed */
+  /* 고친 칸은 바로 오류를 지운다 */
   form.addEventListener('change', function(e){
     var t = e.target;
     if (!t) return;
@@ -1204,6 +1342,7 @@ br.br-sm{display:none}
     if (t === birthDate && errBirth) { errBirth.hidden = true; }
     if (t.name === 'gender' && errGender) { errGender.hidden = true; }
     if (t.name === 'concern' && errConcern) { errConcern.hidden = true; }
+    if (t === contact && errContact) { errContact.hidden = true; }
   });
 })();
 </script>

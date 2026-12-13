@@ -805,9 +805,9 @@ form.is-done .field,form.is-done .form-submit,form.is-done .form-head p{display:
 
           <div class="field" role="group" aria-labelledby="lbl-contact">
             <label class="label" id="lbl-contact" for="contact"><span class="num">05</span>답변 받으실 연락처 <span class="req">필수</span></label>
-            <input class="input" type="text" id="contact" name="contact" autocomplete="off" maxlength="60" placeholder="예: 카톡 ID 또는 010-1234-5678" aria-describedby="hint-contact err-contact">
-            <p class="hint" id="hint-contact">무료 사주 풀이를 돌려받으실 곳입니다. 카카오톡 ID나 휴대폰 번호를 적어 주세요.</p>
-            <p class="err" id="err-contact" hidden>답변 받으실 연락처를 적어 주세요.</p>
+            <input class="input" type="text" id="contact" name="contact" autocomplete="off" maxlength="60" placeholder="예: 이메일 주소 또는 카카오톡 ID" aria-describedby="hint-contact err-contact">
+            <p class="hint" id="hint-contact">무료 사주 풀이를 돌려받으실 곳입니다. 이메일 주소나 카카오톡 ID를 적어 주세요.</p>
+            <p class="err" id="err-contact" hidden>답변 받으실 이메일이나 카카오톡 ID를 적어 주세요.</p>
           </div>
 
           <div class="form-submit">
@@ -1155,14 +1155,14 @@ form.is-done .field,form.is-done .form-submit,form.is-done .form-head p{display:
 
   function contactError(v){
     var s = String(v || '').trim();
-    if (!s) return '답변 받으실 연락처를 적어 주세요.';
+    if (!s) return '답변 받으실 이메일이나 카카오톡 ID를 적어 주세요.';
     if (s.indexOf('@') >= 0 && !looksLikeEmail(s)) {
       return '이메일 주소를 다시 확인해 주세요. (예: name@naver.com)';
     }
     if (/^[\d\s\-+().]+$/.test(s) && s.replace(/[^\d]/g, '').length < 8) {
-      return '전화번호를 다시 확인해 주세요. (예: 010-1234-5678)';
+      return '연락처를 다시 확인해 주세요.';
     }
-    if (s.length < 2) return '답변 받으실 연락처를 적어 주세요.';
+    if (s.length < 2) return '답변 받으실 이메일이나 카카오톡 ID를 적어 주세요.';
     return '';
   }
 
@@ -1186,7 +1186,7 @@ form.is-done .field,form.is-done .form-submit,form.is-done .form-head p{display:
     if (errGender) { errGender.hidden = true; }
     if (errConcern) { errConcern.hidden = true; }
     if (errContact) {
-      errContact.textContent = '답변 받으실 연락처를 적어 주세요.';
+      errContact.textContent = '답변 받으실 이메일이나 카카오톡 ID를 적어 주세요.';
       errContact.hidden = true;
     }
     Array.prototype.forEach.call(form.querySelectorAll('.field.invalid'), function(f){

@@ -3,12 +3,24 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yeonri-saju.github.io/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://yeonri-saju.github.io/assets/saju-pdf-cover.png</image:loc>
-      <image:title>연리 사주 1:1 맞춤 사주 리포트 PDF 표지</image:title>
+      <image:loc>https://yeonri-saju.github.io/assets/saju-minhwa-casual.png</image:loc>
+      <image:title>연리 사주 1:1 맞춤 사주 리포트 — 민화 등용문</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yeonri-saju.github.io/assets/sample-02.jpg</image:loc>
+      <image:title>연리 사주 50페이지 리포트 미리보기 — 주역 본명괘</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yeonri-saju.github.io/assets/sample-03.jpg</image:loc>
+      <image:title>연리 사주 50페이지 리포트 미리보기 — 여섯 효와 동효 풀이</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yeonri-saju.github.io/assets/sample-06.jpg</image:loc>
+      <image:title>연리 사주 50페이지 리포트 미리보기 — 개운법</image:title>
     </image:image>
   </url>
 </urlset>
